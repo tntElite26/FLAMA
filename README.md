@@ -2,7 +2,7 @@
 # NOTA: Lanzamos actualizaciónes constantes de nuestro videojuego!
 
 
-🔥 FLAMA: Aventura de Fuego
+**🔥 FLAMA: Aventura de Fuego**
 
 **El agua te apaga. El hielo te detiene. La lava es tu casa.**
 

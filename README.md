@@ -3,8 +3,8 @@
 
 
 **🔥 FLAMA: Aventura de Fuego**
-
-**El agua te apaga. El hielo te detiene. La lava es tu casa.**
+---------------------------------
+El agua te apaga. El hielo te detiene. La lava es tu casa.
 
 Eres Flama, un héroe nacido del fuego. Corre, salta, lucha y resuelve acertijos en 30 mundos llenos de enemigos, trampas y secretos. Juega en solitario o invita a un amigo.
 

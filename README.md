@@ -2,6 +2,8 @@
 
 🔥 Descarga FLAMA para Android: https://www.kodxstore.opik.net/?m=1#/app/com.kodxstudios.flama
 
+descargar opción 2: https://github.com/tntElite26/FLAMA/releases/download/flama/FLAMA-1.7.0.apk
+
 El agua te apaga. El hielo te detiene. La lava es tu casa. Eres Flama, un héroe nacido del fuego: corre, salta, lucha y resuelve acertijos en solitario o junto a un amigo.
 
 ✨ LO NUEVO

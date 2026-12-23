@@ -45,3 +45,31 @@ Facebook: https://www.facebook.com/share/1ADPE3DzLa/
 Un juego de KodxStudios.
 
 #FLAMA #JuegosAndroid #Multijugador
+
+📱 REQUISITOS MÍNIMOS
+• Android 6.0 o superior
+• 2 GB de RAM
+• Procesador de 4 núcleos (ARM de 32 o 64 bits)
+• Gráficos: OpenGL ES 2.0
+• 250 MB de espacio libre
+• Pantalla táctil (el juego se ve en horizontal)
+
+🔥 REQUISITOS RECOMENDADOS
+• Android 10 o superior
+• 4 GB de RAM o más
+• Procesador de 8 núcleos y 64 bits
+• 300 MB de espacio libre
+
+🌐 CONEXIÓN
+• En solitario: no necesita internet
+• Multijugador cerca: los dos móviles en la misma wifi
+• Multijugador a distancia: internet en los dos móviles
+• Los dos jugadores necesitan la misma versión del juego
+
+🔐 PERMISOS
+• Vibración
+• Internet y estado de la red (solo para el multijugador)
+• Wifi local (para encontrar partidas cercanas)
+
+📦 Descarga: 85 MB
+🌍 Idiomas: español e inglés

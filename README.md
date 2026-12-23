@@ -1,6 +1,7 @@
 <img width="1280" height="720" alt="261989" src="https://github.com/user-attachments/assets/024d3d6f-7f4d-4e5c-8eaa-4e276d59ec16" />
 # NOTA: Lanzamos actualizaciónes constantes de nuestro videojuego!
 
+
 🔥 FLAMA: Aventura de Fuego
 
 **El agua te apaga. El hielo te detiene. La lava es tu casa.**

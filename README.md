@@ -1,75 +1,67 @@
-<img width="1280" height="720" alt="261989" src="https://github.com/user-attachments/assets/fca1f352-5088-43e3-965a-0abbe821e7e0" />
+<img width="1280" height="720" alt="261989" src="https://github.com/user-attachments/assets/024d3d6f-7f4d-4e5c-8eaa-4e276d59ec16" />
+# 🔥 FLAMA: Aventura de Fuego
 
-🔥 Descarga FLAMA para Android: https://www.kodxstore.opik.net/?m=1#/app/com.kodxstudios.flama
+**El agua te apaga. El hielo te detiene. La lava es tu casa.**
 
-descargar opción 2: https://github.com/tntElite26/FLAMA/releases/download/flama/FLAMA-1.7.0.apk
+Eres Flama, un héroe nacido del fuego. Corre, salta, lucha y resuelve acertijos en 30 mundos llenos de enemigos, trampas y secretos. Juega en solitario o invita a un amigo.
 
-El agua te apaga. El hielo te detiene. La lava es tu casa. Eres Flama, un héroe nacido del fuego: corre, salta, lucha y resuelve acertijos en solitario o junto a un amigo.
+## ⬇️ Descargar gratis para Android
 
-✨ LO NUEVO
-🤝 Multijugador para dos: cooperativo, carreras y duelos
-🌍 300 niveles nuevos: ya son 550 en 30 mundos
-👾 40 enemigos nuevos y más jefes
-🎭 100 aspectos nuevos: ya son 112
-📖 Guía de cómo jugar y muchos más ajustes
+- 📦 [**Descargar APK (85 MB)**](https://github.com/tntElite26/FLAMA/releases/download/flama/FLAMA-1.7.0.apk)
+- 🛍️ [**Ver en KodxStore**](https://www.kodxstore.opik.net/?m=1#/app/com.kodxstudios.flama)
 
-🎮 EL JUEGO
-• 4 poderes: tajo, bola de fuego, deslizamiento y tornado
-• 50 combates contra jefes
-• La aventura en solitario funciona sin conexión
-• Sin anuncios
-• En español e inglés
+## 🎮 ¿Qué te espera?
 
-⏱️ CAPÍTULOS
-0:00 El abismo despierta
-0:25 Los 4 poderes de fuego
-0:42 15 mundos nuevos
-1:06 112 aspectos
-1:17 Jefes y enemigos nuevos
-1:52 Guía y ajustes
-2:03 Multijugador: cooperativo
-2:28 Carreras
-2:39 Duelos
-2:58 El jefe final
-3:15 Descarga FLAMA
+- 🌍 **550 niveles** en 30 mundos
+- 🔥 **4 poderes:** tajo, bola de fuego, deslizamiento y tornado
+- 👾 **Más de 50 enemigos** y 50 combates contra jefes
+- 🧩 **Acertijos** con palancas, cajas, portales y gravedad invertida
+- 🎭 **112 aspectos** para tu héroe
+- 🏆 **64 logros** y un desafío nuevo cada día
 
-💬 ¿Cuál es tu poder favorito? ¿Hasta qué nivel llegaste? ¡Te leo en los comentarios!
+## 🤝 Multijugador para dos
 
-📲 SÍGUENOS
-YouTube: https://youtube.com/@tntprojects26
-TikTok: https://www.tiktok.com/@bryancortes2001
-Facebook: https://www.facebook.com/share/1ADPE3DzLa/
+- **Cooperativo:** abran el camino y luchen juntos
+- **Carreras:** gana quien llega antes a la puerta
+- **Duelos:** fuego contra fuego, el primero en llegar a 5
 
-🎵 Música: «DEAD INSIDE» (Slowed + Reverb). Todos los derechos pertenecen a sus autores.
+Conéctense en la misma wifi o a distancia con un código, sin cuentas ni registro. Los dos necesitan la misma versión del juego.
 
-Un juego de KodxStudios.
+## 📱 Requisitos
 
-#FLAMA #JuegosAndroid #Multijugador
+- Android 6.0 o superior
+- 2 GB de RAM (recomendado: 4 GB)
+- 250 MB de espacio libre
+- En solitario funciona sin internet
 
-📱 REQUISITOS MÍNIMOS
-• Android 6.0 o superior
-• 2 GB de RAM
-• Procesador de 4 núcleos (ARM de 32 o 64 bits)
-• Gráficos: OpenGL ES 2.0
-• 250 MB de espacio libre
-• Pantalla táctil (el juego se ve en horizontal)
+## 📲 Cómo instalarlo
 
-🔥 REQUISITOS RECOMENDADOS
-• Android 10 o superior
-• 4 GB de RAM o más
-• Procesador de 8 núcleos y 64 bits
-• 300 MB de espacio libre
+1. Descarga la APK y ábrela en tu móvil.
+2. Si Android lo pide, permite instalar apps de origen desconocido.
+3. Pulsa **Instalar** y ¡a jugar!
 
-🌐 CONEXIÓN
-• En solitario: no necesita internet
-• Multijugador cerca: los dos móviles en la misma wifi
-• Multijugador a distancia: internet en los dos móviles
-• Los dos jugadores necesitan la misma versión del juego
+¿Ya tenías FLAMA? Instálala encima y conservarás tu progreso.
 
-🔐 PERMISOS
-• Vibración
-• Internet y estado de la red (solo para el multijugador)
-• Wifi local (para encontrar partidas cercanas)
+## 💬 Síguenos
 
-📦 Descarga: 85 MB
-🌍 Idiomas: español e inglés
+[YouTube](https://youtube.com/@tntprojects26) · [TikTok](https://www.tiktok.com/@bryancortes2001) · [Facebook](https://www.facebook.com/share/1ADPE3DzLa/)
+
+✅ Sin anuncios · 🌐 Español e inglés
+
+**Un juego de KodxStudios.** ¿Podrás llegar al nivel 550 sin que se apague tu llama?
+
+<img width="1280" height="720" alt="262010" src="https://github.com/user-attachments/assets/4dac2ee3-984f-4e87-9f2b-dd0dc427fbdd" />
+<img width="1280" height="720" alt="262012" src="https://github.com/user-attachments/assets/0882501e-6298-48a9-b912-7637189175b6" />
+<img width="1280" height="720" alt="262013" src="https://github.com/user-attachments/assets/40cb7611-cba5-40b6-a393-a40f824f5250" />
+<img width="1280" height="720" alt="262017" src="https://github.com/user-attachments/assets/260b089e-617c-4dff-a989-c99f3138031b" />
+<img width="1280" height="720" alt="262018" src="https://github.com/user-attachments/assets/5a13cbc2-e414-4dd8-a6df-49b58761b3a7" />
+<img width="1280" height="720" alt="262011" src="https://github.com/user-attachments/assets/0599acf4-91e5-4160-8d90-40542852ce3a" />
+<img width="1280" height="720" alt="262014" src="https://github.com/user-attachments/assets/001434ba-a705-4ead-86da-ed069eed040d" />
+<img width="1280" height="720" alt="262015" src="https://github.com/user-attachments/assets/f6e0c83b-0893-4468-8110-d32c73130640" />
+
+
+🔥 FLAMA 1.7.0 | Juego gratis para Android
+
+
+
+🔥 Juego de acción y plataformas para Android: 550 niveles, jefes y multijugador para dos. Gratis y sin anuncios.
